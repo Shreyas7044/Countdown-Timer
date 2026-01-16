@@ -21,4 +21,4 @@ This beginner-friendly project accepts time in seconds and displays a real-time 
 ---
 
 ## 🖼️ Output Preview
- ![Application Screenshot]()
+ ![Application Screenshot](Countdown-Timer/screenshot.png)
